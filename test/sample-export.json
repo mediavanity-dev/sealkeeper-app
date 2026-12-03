@@ -1,0 +1,33 @@
+{
+ "exportedAt": "2026-12-03",
+ "containers": [
+  {
+   "qrCode": "https://mediavanity-dev.github.io/sealkeeper-app/test/box-1",
+   "content": {
+    "name": "Strawberries",
+    "amount": "500 g"
+   },
+   "storage": "Freezer",
+   "createdAt": "2026-11-12",
+   "expiryDate": "2027-05-12"
+  },
+  {
+   "content": {
+    "name": "Beef goulash",
+    "amount": "4 portions"
+   },
+   "storage": "Freezer",
+   "createdAt": "2026-11-20",
+   "expiryDate": "2027-02-20"
+  },
+  {
+   "content": {
+    "name": "Basil pesto",
+    "amount": "1 jar"
+   },
+   "storage": "Fridge",
+   "createdAt": "2026-12-01",
+   "expiryDate": "2026-12-10"
+  }
+ ]
+}
