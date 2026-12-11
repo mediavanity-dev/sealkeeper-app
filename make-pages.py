@@ -2,7 +2,7 @@
 # Edit the text here, not the generated .html files. APP_LINK is filled in once the app is live.
 import io, os
 
-APP_LINK = ''  # e.g. 'https://apps.apple.com/app/id6842217255' once released
+APP_LINK = 'https://apps.apple.com/app/id6842217255'  # live since 2026-12-07
 EMAIL = 'mediavanity@gmail.com'
 ZW_FAQ_EN = 'https://www.zwilling.com/us/magazine/faqs-app-exit.html'
 ZW_FAQ_DE = 'https://www.zwilling.com/de/magazin/faqs-app-exit.html'
@@ -11,8 +11,8 @@ def page(lang, path, title, desc, body, nav):
     up = '../' if '/' in path else ''
     other = {'en': ('de/', 'Deutsch'), 'de': ('../', 'English')}[lang]
     get = ('<p class="card"><b>{}</b> {}</p>'.format(
-        'SealKeeper for iPhone:' if lang == 'en' else 'SealKeeper fürs iPhone:',
-        f'<a href="{APP_LINK}">{"Download on the App Store" if lang == "en" else "Im App Store laden"}</a>' if APP_LINK
+        'SealKeeper for iPhone' if lang == 'en' else 'SealKeeper fürs iPhone',
+        f'{"is free on the App Store." if lang == "en" else "gibt es kostenlos im App Store."}</p><p><a href="{APP_LINK}"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/{"en-us" if lang == "en" else "de-de"}" alt="{"Download on the App Store" if lang == "en" else "Laden im App Store"}" height="54"></a>' if APP_LINK
         else ('coming to the App Store in December 2026.' if lang == 'en' else 'ab Dezember 2026 im App Store.')))
     return f'''<!doctype html>
 <html lang="{lang}">
@@ -21,6 +21,7 @@ def page(lang, path, title, desc, body, nav):
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{title}</title>
   <meta name="description" content="{desc}">
+  <meta name="apple-itunes-app" content="app-id=6842217255">
   <link rel="icon" href="{up}assets/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
   <link rel="stylesheet" href="{up}assets/site.css">
@@ -81,7 +82,7 @@ SUPPORT_DE = f'''    <h1>SealKeeper: Gefrierschrank-App</h1>
     <p>Deutsch, Englisch, Französisch, Italienisch, Spanisch und Portugiesisch, je nach iPhone-Sprache (oder unter <b>Mehr</b> wählbar).</p>'''
 
 ZW_EN = f'''    <h1>The ZWILLING app is ending: how to keep using your Fresh &amp; Save boxes</h1>
-    <p class="date">Updated 3 December 2026</p>
+    <p class="date">Updated 10 December 2026</p>
     <p class="lead">ZWILLING is discontinuing its app on 31 December 2026. Your FRESH &amp; SAVE boxes, bags and vacuum pump keep working, but from January the app can no longer track what's inside them. Here is what changes, how to save your list now, and your options.</p>
     <h2>What stops on 31 December</h2>
     <p>According to <a href="{ZW_FAQ_EN}">ZWILLING's own FAQ</a>, from January 2027 the app can't be downloaded or opened, even offline. Storage tracking, saved boxes, expiry notifications and shopping lists end, and scanning a box's QR or NFC code no longer opens the app. Your zwilling.com account and the products' warranty are not affected.</p>
@@ -98,7 +99,7 @@ ZW_EN = f'''    <h1>The ZWILLING app is ending: how to keep using your Fresh &am
     <p>SealKeeper is an independent app and is not affiliated with, endorsed by or connected to ZWILLING J.A. Henckels AG. ZWILLING and FRESH &amp; SAVE are trademarks of their owner, named here only to say which containers SealKeeper works with.</p>'''
 
 ZW_DE = f'''    <h1>ZWILLING-App eingestellt: So nutzen Sie Ihre Fresh &amp; Save Boxen weiter</h1>
-    <p class="date">Stand: 3. Dezember 2026</p>
+    <p class="date">Stand: 10. Dezember 2026</p>
     <p class="lead">ZWILLING stellt seine App am 31. Dezember 2026 ein. Ihre FRESH &amp; SAVE Boxen, Beutel und die Vakuumpumpe funktionieren weiter, aber ab Januar kann die App nicht mehr festhalten, was darin ist. Was sich ändert, wie Sie Ihre Liste jetzt sichern und welche Möglichkeiten es gibt.</p>
     <h2>Was am 31. Dezember endet</h2>
     <p>Laut <a href="{ZW_FAQ_DE}">ZWILLINGs eigenen FAQ</a> lässt sich die App ab Januar 2027 weder laden noch öffnen, auch nicht offline. Vorratsübersicht, gespeicherte Boxen, Erinnerungen und Einkaufslisten entfallen, und das Scannen eines QR- oder NFC-Codes führt nicht mehr zur App. Ihr zwilling.com-Konto und die Garantie der Produkte sind nicht betroffen.</p>
